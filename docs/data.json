@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:00:11.028Z",
+ "generatedAt": "2026-12-26T16:25:43.188Z",
  "owners": [
   {
    "login": "bettercallzaal",
@@ -22,11 +22,11 @@
  ],
  "contributions": {
   "bettercallzaal": {
-   "commits": 17706,
+   "commits": 17708,
    "prs": 6546,
    "issues": 255,
    "newRepos": 31,
-   "total": 47501,
+   "total": 47508,
    "days": [
     [
      "2025-12-21",
@@ -1510,16 +1510,16 @@
     ],
     [
      "2026-12-26",
-     2
+     9
     ]
    ]
   },
   "ZAODEVZ": {
-   "commits": 870,
+   "commits": 872,
    "prs": 302,
    "issues": 8,
    "newRepos": 46,
-   "total": 1227,
+   "total": 1229,
    "days": [
     [
      "2025-12-21",
@@ -3003,7 +3003,7 @@
     ],
     [
      "2026-12-26",
-     1
+     3
     ]
    ]
   }
@@ -3023,18 +3023,18 @@
    "stars": 39,
    "forks": 35,
    "openIssues": 125,
-   "openPRs": 99,
-   "commits30": 992,
-   "commits90": 7792,
-   "commits365": 43698,
-   "commitsAll": 77658,
+   "openPRs": 97,
+   "commits30": 994,
+   "commits90": 7733,
+   "commits365": 43705,
+   "commitsAll": 77665,
    "sizeMB": 3018,
    "releases": 29
   },
   "staleness": [
    {
     "name": "hot",
-    "count": 53
+    "count": 50
    },
    {
     "name": "cooling",
@@ -3046,7 +3046,7 @@
    },
    {
     "name": "active",
-    "count": 18
+    "count": 21
    },
    {
     "name": "dormant",
@@ -3121,11 +3121,11 @@
     "count": 8
    },
    {
-    "name": "ZAO OS",
+    "name": "Dev Infra",
     "count": 6
    },
    {
-    "name": "Dev Infra",
+    "name": "ZAO OS",
     "count": 6
    },
    {
@@ -3256,6 +3256,843 @@
  },
  "repos": [
   {
+   "name": "sparkz",
+   "nameWithOwner": "bettercallzaal/sparkz",
+   "account": "bettercallzaal",
+   "url": "https://github.com/bettercallzaal/sparkz",
+   "description": "Sparkz: the home for The ZAO's projects. Each project gets a Hearth, a page for backers, free boosts and a record of what got made. Open source, Farcaster-native.",
+   "homepage": "https://trysparkz.com",
+   "brand": "Sparkz",
+   "archived": false,
+   "fork": false,
+   "template": false,
+   "empty": false,
+   "createdAt": "2026-07-17T19:57:45Z",
+   "pushedAt": "2026-12-26T15:51:54Z",
+   "updatedAt": "2026-12-26T00:58:21Z",
+   "ageDays": 0,
+   "staleness": "hot",
+   "sizeKB": 16150,
+   "stars": 17,
+   "forks": 2,
+   "watchers": 0,
+   "openIssues": 5,
+   "openPRs": 21,
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "pct": 96
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "pct": 2
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "pct": 1
+    },
+    {
+     "name": "PLpgSQL",
+     "color": "#336790",
+     "pct": 1
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "pct": 1
+    },
+    {
+     "name": "Swift",
+     "color": "#F05138",
+     "pct": 0
+    },
+    {
+     "name": "Java",
+     "color": "#b07219",
+     "pct": 0
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "pct": 0
+    }
+   ],
+   "topics": [
+    "ai-agents",
+    "base",
+    "clanker",
+    "creator-economy",
+    "farcaster",
+    "memes",
+    "nextjs",
+    "supabase",
+    "typescript",
+    "web3"
+   ],
+   "defaultBranch": "main",
+   "lastCommit": {
+    "at": "2026-12-26T01:14:34Z",
+    "message": "Player: a song's stream count goes up when your listen counts (#678)"
+   },
+   "commits30": 189,
+   "commits90": 344,
+   "commits365": 503,
+   "commitsAll": 503,
+   "latestRelease": null,
+   "releaseCount": 0,
+   "hasReadme": true,
+   "readmeBytes": 43206,
+   "hasClaudeMd": true,
+   "hasLicenseFile": true,
+   "hasGitignore": true,
+   "hasEnvExample": true,
+   "workflows": [
+    "android-debug-apk.yml",
+    "ci.yml",
+    "db.yml",
+    "grade-gate.yml",
+    "migrations-check.yml"
+   ],
+   "pkg": {
+    "deps": 29,
+    "devDeps": 10,
+    "framework": "Next.js"
+   },
+   "hygiene": {
+    "checks": {
+     "description": true,
+     "topics": true,
+     "readme": true,
+     "license": true,
+     "homepage": true,
+     "ci": true,
+     "gitignore": true
+    },
+    "passed": 7,
+    "total": 7,
+    "score": 100
+   },
+   "contributors": 4,
+   "lastRun": {
+    "name": "grade gate",
+    "status": "completed",
+    "conclusion": "success",
+    "at": "2026-12-26T16:02:12Z",
+    "url": "https://github.com/bettercallzaal/sparkz/actions/runs/51972141499"
+   },
+   "deploy": {
+    "status": 200,
+    "finalUrl": "https://trysparkz.com/",
+    "checkedAt": "2026-12-26T16:27:05.614Z"
+   }
+  },
+  {
+   "name": "zorca",
+   "nameWithOwner": "bettercallzaal/zorca",
+   "account": "bettercallzaal",
+   "url": "https://github.com/bettercallzaal/zorca",
+   "description": "The ZAO orchestration layer for Orca",
+   "homepage": null,
+   "brand": "Dev Infra",
+   "archived": false,
+   "fork": false,
+   "template": false,
+   "empty": false,
+   "createdAt": "2026-08-26T01:21:25Z",
+   "pushedAt": "2026-12-26T15:47:28Z",
+   "updatedAt": "2026-11-09T17:16:28Z",
+   "ageDays": 0,
+   "staleness": "hot",
+   "sizeKB": 2197,
+   "stars": 0,
+   "forks": 1,
+   "watchers": 0,
+   "openIssues": 0,
+   "openPRs": 12,
+   "license": "MIT",
+   "language": "Python",
+   "languageColor": "#3572A5",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "pct": 99
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "pct": 1
+    }
+   ],
+   "topics": [],
+   "defaultBranch": "main",
+   "lastCommit": {
+    "at": "2026-12-25T01:47:42Z",
+    "message": "session-tell: a finished Claude Code session writes one line, and a r…"
+   },
+   "commits30": 69,
+   "commits90": 74,
+   "commits365": 167,
+   "commitsAll": 167,
+   "latestRelease": null,
+   "releaseCount": 0,
+   "hasReadme": true,
+   "readmeBytes": 9864,
+   "hasClaudeMd": true,
+   "hasLicenseFile": true,
+   "hasGitignore": true,
+   "hasEnvExample": false,
+   "workflows": [
+    "ci.yml",
+    "privacy-guard.yml"
+   ],
+   "pkg": null,
+   "hygiene": {
+    "checks": {
+     "description": true,
+     "topics": false,
+     "readme": true,
+     "license": true,
+     "homepage": false,
+     "ci": true,
+     "gitignore": true
+    },
+    "passed": 5,
+    "total": 7,
+    "score": 71
+   },
+   "contributors": 3,
+   "lastRun": {
+    "name": "Privacy guard",
+    "status": "completed",
+    "conclusion": "success",
+    "at": "2026-12-26T15:48:06Z",
+    "url": "https://github.com/bettercallzaal/zorca/actions/runs/51970518802"
+   }
+  },
+  {
+   "name": "ZAOOS",
+   "nameWithOwner": "bettercallzaal/ZAOOS",
+   "account": "bettercallzaal",
+   "url": "https://github.com/bettercallzaal/ZAOOS",
+   "description": null,
+   "homepage": "https://zaoos.vercel.app",
+   "brand": "ZAO OS",
+   "archived": false,
+   "fork": false,
+   "template": false,
+   "empty": false,
+   "createdAt": "2026-03-12T22:20:14Z",
+   "pushedAt": "2026-12-26T15:43:31Z",
+   "updatedAt": "2026-11-25T09:30:35Z",
+   "ageDays": 0,
+   "staleness": "hot",
+   "sizeKB": 189316,
+   "stars": 1,
+   "forks": 2,
+   "watchers": 0,
+   "openIssues": 43,
+   "openPRs": 18,
+   "license": "MIT",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "pct": 90
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "pct": 3
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "pct": 2
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "pct": 2
+    },
+    {
+     "name": "Go Template",
+     "color": "#00ADD8",
+     "pct": 1
+    },
+    {
+     "name": "PLpgSQL",
+     "color": "#336790",
+     "pct": 1
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "pct": 1
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "pct": 0
+    }
+   ],
+   "topics": [],
+   "defaultBranch": "main",
+   "lastCommit": {
+    "at": "2026-12-25T01:47:03Z",
+    "message": "zao-devz: /approve checks the exact version and the test results befo…"
+   },
+   "commits30": 47,
+   "commits90": 634,
+   "commits365": 5959,
+   "commitsAll": 5959,
+   "latestRelease": {
+    "tag": "v1.2.0",
+    "at": "2026-03-14T14:40:06Z"
+   },
+   "releaseCount": 1,
+   "hasReadme": true,
+   "readmeBytes": 48233,
+   "hasClaudeMd": true,
+   "hasLicenseFile": true,
+   "hasGitignore": true,
+   "hasEnvExample": true,
+   "workflows": [
+    "add-secrets.md",
+    "ci.yml",
+    "claims-check.yml",
+    "doc-collision-guard.yml",
+    "estate-health.yml",
+    "merge-pause-sweep.yml",
+    "nightly-check.yml",
+    "privacy-guard.yml",
+    "research-index.yml"
+   ],
+   "pkg": {
+    "deps": 85,
+    "devDeps": 24,
+    "framework": "Next.js"
+   },
+   "hygiene": {
+    "checks": {
+     "description": false,
+     "topics": false,
+     "readme": true,
+     "license": true,
+     "homepage": true,
+     "ci": true,
+     "gitignore": true
+    },
+    "passed": 5,
+    "total": 7,
+    "score": 71
+   },
+   "contributors": 13,
+   "lastRun": {
+    "name": "CI",
+    "status": "completed",
+    "conclusion": "success",
+    "at": "2026-12-26T15:54:10Z",
+    "url": "https://github.com/bettercallzaal/ZAOOS/actions/runs/51970013825"
+   },
+   "deploy": {
+    "status": 200,
+    "finalUrl": "https://zaoos.com/",
+    "checkedAt": "2026-12-26T16:27:05.881Z"
+   }
+  },
+  {
+   "name": "poidhz",
+   "nameWithOwner": "bettercallzaal/poidhz",
+   "account": "bettercallzaal",
+   "url": "https://github.com/bettercallzaal/poidhz",
+   "description": "BCZ POIDH bounty ops: rounds, judging pages, brand kits, leaderboard. Source of truth for every BCZ-issued POIDH bounty.",
+   "homepage": "https://zpoidh.vercel.app",
+   "brand": "POIDH",
+   "archived": false,
+   "fork": false,
+   "template": false,
+   "empty": false,
+   "createdAt": "2026-05-31T19:02:07Z",
+   "pushedAt": "2026-12-26T12:47:32Z",
+   "updatedAt": "2026-11-12T15:59:36Z",
+   "ageDays": 0,
+   "staleness": "hot",
+   "sizeKB": 27243,
+   "stars": 0,
+   "forks": 2,
+   "watchers": 0,
+   "openIssues": 4,
+   "openPRs": 3,
+   "license": "NOASSERTION",
+   "language": "Python",
+   "languageColor": "#3572A5",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "pct": 43
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "pct": 38
+    },
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "pct": 16
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "pct": 3
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "pct": 0
+    }
+   ],
+   "topics": [],
+   "defaultBranch": "main",
+   "lastCommit": {
+    "at": "2026-12-26T12:47:31Z",
+    "message": "chore: auto-refresh POIDH leaderboard data (refresh-leaderboard.yml)"
+   },
+   "commits30": 137,
+   "commits90": 594,
+   "commits365": 1416,
+   "commitsAll": 1416,
+   "latestRelease": {
+    "tag": "bettercallzaal-song-mp3",
+    "at": "2026-11-03T11:02:28Z"
+   },
+   "releaseCount": 2,
+   "hasReadme": true,
+   "readmeBytes": 26467,
+   "hasClaudeMd": false,
+   "hasLicenseFile": true,
+   "hasGitignore": true,
+   "hasEnvExample": false,
+   "workflows": [
+    "pr-checks.yml",
+    "refresh-bounty-dashboard.yml",
+    "refresh-leaderboard.yml"
+   ],
+   "pkg": null,
+   "hygiene": {
+    "checks": {
+     "description": true,
+     "topics": false,
+     "readme": true,
+     "license": true,
+     "homepage": true,
+     "ci": true,
+     "gitignore": true
+    },
+    "passed": 6,
+    "total": 7,
+    "score": 86
+   },
+   "contributors": 5,
+   "lastRun": {
+    "name": "Refresh POIDH Leaderboard",
+    "status": "completed",
+    "conclusion": "success",
+    "at": "2026-12-26T12:47:35Z",
+    "url": "https://github.com/bettercallzaal/poidhz/actions/runs/51949743134"
+   },
+   "deploy": {
+    "status": 200,
+    "finalUrl": "https://poidhz.com/",
+    "checkedAt": "2026-12-26T16:27:06.095Z"
+   }
+  },
+  {
+   "name": "zabalgames",
+   "nameWithOwner": "ZAODEVZ/zabalgames",
+   "account": "ZAODEVZ",
+   "url": "https://github.com/ZAODEVZ/zabalgames",
+   "description": null,
+   "homepage": "https://zabalgames.vercel.app",
+   "brand": "ZABAL",
+   "archived": false,
+   "fork": false,
+   "template": false,
+   "empty": false,
+   "createdAt": "2026-05-23T22:08:09Z",
+   "pushedAt": "2026-12-26T11:45:21Z",
+   "updatedAt": "2026-11-12T14:49:45Z",
+   "ageDays": 0,
+   "staleness": "hot",
+   "sizeKB": 13472,
+   "stars": 2,
+   "forks": 0,
+   "watchers": 0,
+   "openIssues": 8,
+   "openPRs": 1,
+   "license": "MIT",
+   "language": "HTML",
+   "languageColor": "#e34c26",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "pct": 67
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "pct": 30
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "pct": 1
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "pct": 1
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "pct": 0
+    }
+   ],
+   "topics": [],
+   "defaultBranch": "main",
+   "lastCommit": {
+    "at": "2026-12-26T11:45:20Z",
+    "message": "chore(backup): nightly KV export"
+   },
+   "commits30": 35,
+   "commits90": 96,
+   "commits365": 1693,
+   "commitsAll": 1693,
+   "latestRelease": null,
+   "releaseCount": 0,
+   "hasReadme": true,
+   "readmeBytes": 16097,
+   "hasClaudeMd": true,
+   "hasLicenseFile": true,
+   "hasGitignore": true,
+   "hasEnvExample": false,
+   "workflows": [
+    "ci.yml",
+    "kv-backup.yml"
+   ],
+   "pkg": null,
+   "hygiene": {
+    "checks": {
+     "description": false,
+     "topics": false,
+     "readme": true,
+     "license": true,
+     "homepage": true,
+     "ci": true,
+     "gitignore": true
+    },
+    "passed": 5,
+    "total": 7,
+    "score": 71
+   },
+   "contributors": 4,
+   "lastRun": {
+    "name": "KV backup",
+    "status": "completed",
+    "conclusion": "success",
+    "at": "2026-12-26T11:45:24Z",
+    "url": "https://github.com/ZAODEVZ/zabalgames/actions/runs/51942998267"
+   },
+   "deploy": {
+    "status": 200,
+    "finalUrl": "https://zabalgamez.com/",
+    "checkedAt": "2026-12-26T16:27:07.690Z"
+   }
+  },
+  {
+   "name": "bcz-yapz",
+   "nameWithOwner": "bettercallzaal/bcz-yapz",
+   "account": "bettercallzaal",
+   "url": "https://github.com/bettercallzaal/bcz-yapz",
+   "description": null,
+   "homepage": "https://bcz-yapz.vercel.app",
+   "brand": "BetterCallZaal",
+   "archived": false,
+   "fork": false,
+   "template": false,
+   "empty": false,
+   "createdAt": "2026-05-06T10:19:14Z",
+   "pushedAt": "2026-12-26T11:05:28Z",
+   "updatedAt": "2026-10-31T14:48:32Z",
+   "ageDays": 0,
+   "staleness": "hot",
+   "sizeKB": 25019,
+   "stars": 0,
+   "forks": 1,
+   "watchers": 0,
+   "openIssues": 0,
+   "openPRs": 9,
+   "license": "NOASSERTION",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "pct": 80
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "pct": 19
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "pct": 1
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "pct": 0
+    }
+   ],
+   "topics": [],
+   "defaultBranch": "main",
+   "lastCommit": {
+    "at": "2026-12-26T11:05:28Z",
+    "message": "Upcoming episodes: comments, add to calendar, and a guest invite (#89)"
+   },
+   "commits30": 35,
+   "commits90": 47,
+   "commits365": 110,
+   "commitsAll": 110,
+   "latestRelease": null,
+   "releaseCount": 0,
+   "hasReadme": true,
+   "readmeBytes": 3256,
+   "hasClaudeMd": true,
+   "hasLicenseFile": true,
+   "hasGitignore": true,
+   "hasEnvExample": true,
+   "workflows": [
+    "draft-socials.yml"
+   ],
+   "pkg": {
+    "deps": 7,
+    "devDeps": 10,
+    "framework": "Next.js"
+   },
+   "hygiene": {
+    "checks": {
+     "description": false,
+     "topics": false,
+     "readme": true,
+     "license": true,
+     "homepage": true,
+     "ci": true,
+     "gitignore": true
+    },
+    "passed": 5,
+    "total": 7,
+    "score": 71
+   },
+   "contributors": 2,
+   "lastRun": {
+    "name": "Draft socials for published episodes",
+    "status": "completed",
+    "conclusion": "success",
+    "at": "2026-12-26T02:23:59Z",
+    "url": "https://github.com/bettercallzaal/bcz-yapz/actions/runs/51883531157"
+   },
+   "deploy": {
+    "status": 200,
+    "finalUrl": "https://bczyapz.com/",
+    "checkedAt": "2026-12-26T16:27:06.030Z"
+   }
+  },
+  {
+   "name": "zao-stats",
+   "nameWithOwner": "ZAODEVZ/zao-stats",
+   "account": "ZAODEVZ",
+   "url": "https://github.com/ZAODEVZ/zao-stats",
+   "description": "ZAO Respect holders on Optimism and WaveWarZ numbers, read from the source every night",
+   "homepage": null,
+   "brand": "ZAO Core",
+   "archived": false,
+   "fork": false,
+   "template": false,
+   "empty": false,
+   "createdAt": "2026-11-13T04:48:52Z",
+   "pushedAt": "2026-12-26T10:37:44Z",
+   "updatedAt": "2026-11-13T04:49:23Z",
+   "ageDays": 0,
+   "staleness": "hot",
+   "sizeKB": 578,
+   "stars": 0,
+   "forks": 0,
+   "watchers": 0,
+   "openIssues": 0,
+   "openPRs": 0,
+   "license": "NOASSERTION",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "pct": 100
+    }
+   ],
+   "topics": [],
+   "defaultBranch": "main",
+   "lastCommit": {
+    "at": "2026-12-26T10:37:43Z",
+    "message": "update: 2026-12-26"
+   },
+   "commits30": 29,
+   "commits90": 45,
+   "commits365": 45,
+   "commitsAll": 45,
+   "latestRelease": null,
+   "releaseCount": 0,
+   "hasReadme": true,
+   "readmeBytes": 6325,
+   "hasClaudeMd": false,
+   "hasLicenseFile": true,
+   "hasGitignore": true,
+   "hasEnvExample": false,
+   "workflows": [
+    "update.yml"
+   ],
+   "pkg": {
+    "deps": 0,
+    "devDeps": 0,
+    "framework": null
+   },
+   "hygiene": {
+    "checks": {
+     "description": true,
+     "topics": false,
+     "readme": true,
+     "license": true,
+     "homepage": false,
+     "ci": true,
+     "gitignore": true
+    },
+    "passed": 5,
+    "total": 7,
+    "score": 71
+   },
+   "contributors": 2,
+   "lastRun": {
+    "name": "pages build and deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "at": "2026-12-26T10:38:35Z",
+    "url": "https://github.com/ZAODEVZ/zao-stats/actions/runs/51935745987"
+   }
+  },
+  {
+   "name": "zao-repos",
+   "nameWithOwner": "bettercallzaal/zao-repos",
+   "account": "bettercallzaal",
+   "url": "https://github.com/bettercallzaal/zao-repos",
+   "description": "Live dashboard over every public ZAO GitHub repository - activity, deploys, hygiene, portfolio",
+   "homepage": "https://bettercallzaal.github.io/zao-repos",
+   "brand": "ZAO Core",
+   "archived": false,
+   "fork": false,
+   "template": false,
+   "empty": false,
+   "createdAt": "2026-09-12T13:58:42Z",
+   "pushedAt": "2026-12-26T10:01:44Z",
+   "updatedAt": "2026-11-12T12:14:20Z",
+   "ageDays": 0,
+   "staleness": "hot",
+   "sizeKB": 1325,
+   "stars": 0,
+   "forks": 0,
+   "watchers": 0,
+   "openIssues": 0,
+   "openPRs": 0,
+   "license": "MIT",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "pct": 100
+    }
+   ],
+   "topics": [],
+   "defaultBranch": "main",
+   "lastCommit": {
+    "at": "2026-12-26T10:01:43Z",
+    "message": "chore: refresh repo data 2026-12-26T10:01Z"
+   },
+   "commits30": 82,
+   "commits90": 328,
+   "commits365": 415,
+   "commitsAll": 415,
+   "latestRelease": null,
+   "releaseCount": 0,
+   "hasReadme": true,
+   "readmeBytes": 3527,
+   "hasClaudeMd": false,
+   "hasLicenseFile": true,
+   "hasGitignore": true,
+   "hasEnvExample": false,
+   "workflows": [
+    "sync.yml"
+   ],
+   "pkg": {
+    "deps": 0,
+    "devDeps": 1,
+    "framework": null
+   },
+   "hygiene": {
+    "checks": {
+     "description": true,
+     "topics": false,
+     "readme": true,
+     "license": true,
+     "homepage": true,
+     "ci": true,
+     "gitignore": true
+    },
+    "passed": 6,
+    "total": 7,
+    "score": 86
+   },
+   "contributors": 2,
+   "lastRun": {
+    "name": "Sync repo data",
+    "status": "in_progress",
+    "conclusion": null,
+    "at": "2026-12-26T16:25:41Z",
+    "url": "https://github.com/bettercallzaal/zao-repos/actions/runs/51975054474"
+   },
+   "deploy": {
+    "status": 200,
+    "finalUrl": "https://bettercallzaal.github.io/zao-repos/",
+    "checkedAt": "2026-12-26T16:27:05.689Z"
+   }
+  },
+  {
    "name": "zao-website",
    "nameWithOwner": "bettercallzaal/zao-website",
    "account": "bettercallzaal",
@@ -3346,16 +4183,16 @@
    },
    "contributors": 2,
    "lastRun": {
-    "name": "CI",
+    "name": "Uptime",
     "status": "completed",
     "conclusion": "success",
-    "at": "2026-12-26T07:35:38Z",
-    "url": "https://github.com/bettercallzaal/zao-website/actions/runs/51916122561"
+    "at": "2026-12-26T12:40:47Z",
+    "url": "https://github.com/bettercallzaal/zao-website/actions/runs/51949064406"
    },
    "deploy": {
     "status": 404,
     "finalUrl": "https://zao-website.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:34.591Z"
+    "checkedAt": "2026-12-26T16:27:05.461Z"
    }
   },
   {
@@ -3428,7 +4265,7 @@
     "message": "Update Next.js to 15.5.31 (#304)"
    },
    "commits30": 4,
-   "commits90": 7,
+   "commits90": 6,
    "commits365": 525,
    "commitsAll": 525,
    "latestRelease": null,
@@ -3465,583 +4302,16 @@
    },
    "contributors": 6,
    "lastRun": {
-    "name": "Check Paper Rewrites",
+    "name": "auto-close-merged-tasks",
     "status": "completed",
     "conclusion": "success",
-    "at": "2026-12-26T07:24:30Z",
-    "url": "https://github.com/ZAODEVZ/ZAOcowork/actions/runs/51915150154"
+    "at": "2026-12-26T14:13:10Z",
+    "url": "https://github.com/ZAODEVZ/ZAOcowork/actions/runs/51959461402"
    },
    "deploy": {
     "status": 200,
     "finalUrl": "https://za-ocowork.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.803Z"
-   }
-  },
-  {
-   "name": "bcz-yapz",
-   "nameWithOwner": "bettercallzaal/bcz-yapz",
-   "account": "bettercallzaal",
-   "url": "https://github.com/bettercallzaal/bcz-yapz",
-   "description": null,
-   "homepage": "https://bcz-yapz.vercel.app",
-   "brand": "BetterCallZaal",
-   "archived": false,
-   "fork": false,
-   "template": false,
-   "empty": false,
-   "createdAt": "2026-05-06T10:19:14Z",
-   "pushedAt": "2026-12-26T07:21:07Z",
-   "updatedAt": "2026-10-31T14:48:32Z",
-   "ageDays": 0,
-   "staleness": "hot",
-   "sizeKB": 25017,
-   "stars": 0,
-   "forks": 1,
-   "watchers": 0,
-   "openIssues": 0,
-   "openPRs": 10,
-   "license": "NOASSERTION",
-   "language": "TypeScript",
-   "languageColor": "#3178c6",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "pct": 80
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "pct": 19
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "pct": 1
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "pct": 0
-    }
-   ],
-   "topics": [],
-   "defaultBranch": "main",
-   "lastCommit": {
-    "at": "2026-12-26T02:24:37Z",
-    "message": "ZABAL Gamez tab in the archive: 28 workshop videos (#91)"
-   },
-   "commits30": 34,
-   "commits90": 47,
-   "commits365": 109,
-   "commitsAll": 109,
-   "latestRelease": null,
-   "releaseCount": 0,
-   "hasReadme": true,
-   "readmeBytes": 3256,
-   "hasClaudeMd": true,
-   "hasLicenseFile": true,
-   "hasGitignore": true,
-   "hasEnvExample": true,
-   "workflows": [
-    "draft-socials.yml"
-   ],
-   "pkg": {
-    "deps": 7,
-    "devDeps": 10,
-    "framework": "Next.js"
-   },
-   "hygiene": {
-    "checks": {
-     "description": false,
-     "topics": false,
-     "readme": true,
-     "license": true,
-     "homepage": true,
-     "ci": true,
-     "gitignore": true
-    },
-    "passed": 5,
-    "total": 7,
-    "score": 71
-   },
-   "contributors": 2,
-   "lastRun": {
-    "name": "Draft socials for published episodes",
-    "status": "completed",
-    "conclusion": "success",
-    "at": "2026-12-26T02:23:59Z",
-    "url": "https://github.com/bettercallzaal/bcz-yapz/actions/runs/51883531157"
-   },
-   "deploy": {
-    "status": 200,
-    "finalUrl": "https://bczyapz.com/",
-    "checkedAt": "2026-12-26T10:01:34.985Z"
-   }
-  },
-  {
-   "name": "poidhz",
-   "nameWithOwner": "bettercallzaal/poidhz",
-   "account": "bettercallzaal",
-   "url": "https://github.com/bettercallzaal/poidhz",
-   "description": "BCZ POIDH bounty ops: rounds, judging pages, brand kits, leaderboard. Source of truth for every BCZ-issued POIDH bounty.",
-   "homepage": "https://zpoidh.vercel.app",
-   "brand": "POIDH",
-   "archived": false,
-   "fork": false,
-   "template": false,
-   "empty": false,
-   "createdAt": "2026-05-31T19:02:07Z",
-   "pushedAt": "2026-12-26T05:30:55Z",
-   "updatedAt": "2026-11-12T15:59:36Z",
-   "ageDays": 0,
-   "staleness": "hot",
-   "sizeKB": 27118,
-   "stars": 0,
-   "forks": 2,
-   "watchers": 0,
-   "openIssues": 4,
-   "openPRs": 4,
-   "license": "NOASSERTION",
-   "language": "Python",
-   "languageColor": "#3572A5",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "pct": 43
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "pct": 39
-    },
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "pct": 14
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "pct": 3
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "pct": 0
-    }
-   ],
-   "topics": [],
-   "defaultBranch": "main",
-   "lastCommit": {
-    "at": "2026-12-26T05:30:54Z",
-    "message": "chore: auto-refresh POIDH leaderboard data (refresh-leaderboard.yml)"
-   },
-   "commits30": 134,
-   "commits90": 611,
-   "commits365": 1413,
-   "commitsAll": 1413,
-   "latestRelease": {
-    "tag": "bettercallzaal-song-mp3",
-    "at": "2026-11-03T11:02:28Z"
-   },
-   "releaseCount": 2,
-   "hasReadme": true,
-   "readmeBytes": 26467,
-   "hasClaudeMd": false,
-   "hasLicenseFile": true,
-   "hasGitignore": true,
-   "hasEnvExample": false,
-   "workflows": [
-    "pr-checks.yml",
-    "refresh-bounty-dashboard.yml",
-    "refresh-leaderboard.yml"
-   ],
-   "pkg": null,
-   "hygiene": {
-    "checks": {
-     "description": true,
-     "topics": false,
-     "readme": true,
-     "license": true,
-     "homepage": true,
-     "ci": true,
-     "gitignore": true
-    },
-    "passed": 6,
-    "total": 7,
-    "score": 86
-   },
-   "contributors": 5,
-   "lastRun": {
-    "name": "Refresh POIDH Leaderboard",
-    "status": "completed",
-    "conclusion": "success",
-    "at": "2026-12-26T05:30:58Z",
-    "url": "https://github.com/bettercallzaal/poidhz/actions/runs/51903165114"
-   },
-   "deploy": {
-    "status": 200,
-    "finalUrl": "https://poidhz.com/",
-    "checkedAt": "2026-12-26T10:01:35.077Z"
-   }
-  },
-  {
-   "name": "zao-repos",
-   "nameWithOwner": "bettercallzaal/zao-repos",
-   "account": "bettercallzaal",
-   "url": "https://github.com/bettercallzaal/zao-repos",
-   "description": "Live dashboard over every public ZAO GitHub repository - activity, deploys, hygiene, portfolio",
-   "homepage": "https://bettercallzaal.github.io/zao-repos",
-   "brand": "ZAO Core",
-   "archived": false,
-   "fork": false,
-   "template": false,
-   "empty": false,
-   "createdAt": "2026-09-12T13:58:42Z",
-   "pushedAt": "2026-12-26T03:02:56Z",
-   "updatedAt": "2026-11-12T12:14:20Z",
-   "ageDays": 0,
-   "staleness": "hot",
-   "sizeKB": 1322,
-   "stars": 0,
-   "forks": 0,
-   "watchers": 0,
-   "openIssues": 0,
-   "openPRs": 0,
-   "license": "MIT",
-   "language": "JavaScript",
-   "languageColor": "#f1e05a",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "pct": 100
-    }
-   ],
-   "topics": [],
-   "defaultBranch": "main",
-   "lastCommit": {
-    "at": "2026-12-26T03:02:55Z",
-    "message": "chore: refresh repo data 2026-12-26T03:02Z"
-   },
-   "commits30": 81,
-   "commits90": 328,
-   "commits365": 414,
-   "commitsAll": 414,
-   "latestRelease": null,
-   "releaseCount": 0,
-   "hasReadme": true,
-   "readmeBytes": 3527,
-   "hasClaudeMd": false,
-   "hasLicenseFile": true,
-   "hasGitignore": true,
-   "hasEnvExample": false,
-   "workflows": [
-    "sync.yml"
-   ],
-   "pkg": {
-    "deps": 0,
-    "devDeps": 1,
-    "framework": null
-   },
-   "hygiene": {
-    "checks": {
-     "description": true,
-     "topics": false,
-     "readme": true,
-     "license": true,
-     "homepage": true,
-     "ci": true,
-     "gitignore": true
-    },
-    "passed": 6,
-    "total": 7,
-    "score": 86
-   },
-   "contributors": 2,
-   "lastRun": {
-    "name": "Sync repo data",
-    "status": "in_progress",
-    "conclusion": null,
-    "at": "2026-12-26T10:00:09Z",
-    "url": "https://github.com/bettercallzaal/zao-repos/actions/runs/51931601315"
-   },
-   "deploy": {
-    "status": 200,
-    "finalUrl": "https://bettercallzaal.github.io/zao-repos/",
-    "checkedAt": "2026-12-26T10:01:34.851Z"
-   }
-  },
-  {
-   "name": "sparkz",
-   "nameWithOwner": "bettercallzaal/sparkz",
-   "account": "bettercallzaal",
-   "url": "https://github.com/bettercallzaal/sparkz",
-   "description": "Sparkz: the home for The ZAO's projects. Each project gets a Hearth, a page for backers, free boosts and a record of what got made. Open source, Farcaster-native.",
-   "homepage": "https://trysparkz.com",
-   "brand": "Sparkz",
-   "archived": false,
-   "fork": false,
-   "template": false,
-   "empty": false,
-   "createdAt": "2026-07-17T19:57:45Z",
-   "pushedAt": "2026-12-26T01:19:00Z",
-   "updatedAt": "2026-12-26T00:58:21Z",
-   "ageDays": 0,
-   "staleness": "hot",
-   "sizeKB": 16150,
-   "stars": 17,
-   "forks": 2,
-   "watchers": 0,
-   "openIssues": 5,
-   "openPRs": 21,
-   "license": "Apache-2.0",
-   "language": "TypeScript",
-   "languageColor": "#3178c6",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "pct": 96
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "pct": 2
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "pct": 1
-    },
-    {
-     "name": "PLpgSQL",
-     "color": "#336790",
-     "pct": 1
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "pct": 1
-    },
-    {
-     "name": "Swift",
-     "color": "#F05138",
-     "pct": 0
-    },
-    {
-     "name": "Java",
-     "color": "#b07219",
-     "pct": 0
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "pct": 0
-    }
-   ],
-   "topics": [
-    "ai-agents",
-    "base",
-    "clanker",
-    "creator-economy",
-    "farcaster",
-    "memes",
-    "nextjs",
-    "supabase",
-    "typescript",
-    "web3"
-   ],
-   "defaultBranch": "main",
-   "lastCommit": {
-    "at": "2026-12-26T01:14:34Z",
-    "message": "Player: a song's stream count goes up when your listen counts (#678)"
-   },
-   "commits30": 192,
-   "commits90": 344,
-   "commits365": 503,
-   "commitsAll": 503,
-   "latestRelease": null,
-   "releaseCount": 0,
-   "hasReadme": true,
-   "readmeBytes": 43206,
-   "hasClaudeMd": true,
-   "hasLicenseFile": true,
-   "hasGitignore": true,
-   "hasEnvExample": true,
-   "workflows": [
-    "android-debug-apk.yml",
-    "ci.yml",
-    "db.yml",
-    "grade-gate.yml",
-    "migrations-check.yml"
-   ],
-   "pkg": {
-    "deps": 29,
-    "devDeps": 10,
-    "framework": "Next.js"
-   },
-   "hygiene": {
-    "checks": {
-     "description": true,
-     "topics": true,
-     "readme": true,
-     "license": true,
-     "homepage": true,
-     "ci": true,
-     "gitignore": true
-    },
-    "passed": 7,
-    "total": 7,
-    "score": 100
-   },
-   "contributors": 4,
-   "lastRun": {
-    "name": "grade gate",
-    "status": "completed",
-    "conclusion": "success",
-    "at": "2026-12-26T04:12:23Z",
-    "url": "https://github.com/bettercallzaal/sparkz/actions/runs/51895038305"
-   },
-   "deploy": {
-    "status": 200,
-    "finalUrl": "https://trysparkz.com/",
-    "checkedAt": "2026-12-26T10:01:34.787Z"
-   }
-  },
-  {
-   "name": "ZAOOS",
-   "nameWithOwner": "bettercallzaal/ZAOOS",
-   "account": "bettercallzaal",
-   "url": "https://github.com/bettercallzaal/ZAOOS",
-   "description": null,
-   "homepage": "https://zaoos.vercel.app",
-   "brand": "ZAO OS",
-   "archived": false,
-   "fork": false,
-   "template": false,
-   "empty": false,
-   "createdAt": "2026-03-12T22:20:14Z",
-   "pushedAt": "2026-12-26T00:52:18Z",
-   "updatedAt": "2026-11-25T09:30:35Z",
-   "ageDays": 0,
-   "staleness": "hot",
-   "sizeKB": 189316,
-   "stars": 1,
-   "forks": 2,
-   "watchers": 0,
-   "openIssues": 43,
-   "openPRs": 18,
-   "license": "MIT",
-   "language": "TypeScript",
-   "languageColor": "#3178c6",
-   "languages": [
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "pct": 90
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "pct": 3
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "pct": 2
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "pct": 2
-    },
-    {
-     "name": "Go Template",
-     "color": "#00ADD8",
-     "pct": 1
-    },
-    {
-     "name": "PLpgSQL",
-     "color": "#336790",
-     "pct": 1
-    },
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "pct": 1
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "pct": 0
-    }
-   ],
-   "topics": [],
-   "defaultBranch": "main",
-   "lastCommit": {
-    "at": "2026-12-25T01:47:03Z",
-    "message": "zao-devz: /approve checks the exact version and the test results befo…"
-   },
-   "commits30": 47,
-   "commits90": 636,
-   "commits365": 5959,
-   "commitsAll": 5959,
-   "latestRelease": {
-    "tag": "v1.2.0",
-    "at": "2026-03-14T14:40:06Z"
-   },
-   "releaseCount": 1,
-   "hasReadme": true,
-   "readmeBytes": 48233,
-   "hasClaudeMd": true,
-   "hasLicenseFile": true,
-   "hasGitignore": true,
-   "hasEnvExample": true,
-   "workflows": [
-    "add-secrets.md",
-    "ci.yml",
-    "claims-check.yml",
-    "doc-collision-guard.yml",
-    "estate-health.yml",
-    "merge-pause-sweep.yml",
-    "nightly-check.yml",
-    "privacy-guard.yml",
-    "research-index.yml"
-   ],
-   "pkg": {
-    "deps": 85,
-    "devDeps": 24,
-    "framework": "Next.js"
-   },
-   "hygiene": {
-    "checks": {
-     "description": false,
-     "topics": false,
-     "readme": true,
-     "license": true,
-     "homepage": true,
-     "ci": true,
-     "gitignore": true
-    },
-    "passed": 5,
-    "total": 7,
-    "score": 71
-   },
-   "contributors": 13,
-   "lastRun": {
-    "name": "merge-pause-sweep",
-    "status": "completed",
-    "conclusion": "success",
-    "at": "2026-12-26T06:41:36Z",
-    "url": "https://github.com/bettercallzaal/ZAOOS/actions/runs/51910644765"
-   },
-   "deploy": {
-    "status": 200,
-    "finalUrl": "https://zaoos.com/",
-    "checkedAt": "2026-12-26T10:01:35.064Z"
+    "checkedAt": "2026-12-26T16:27:07.821Z"
    }
   },
   {
@@ -4149,7 +4419,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://za-oscout.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.854Z"
+    "checkedAt": "2026-12-26T16:27:07.961Z"
    }
   },
   {
@@ -4202,7 +4472,7 @@
     "message": "Give Zaal's own email on his contact pages (ORD-2543) (#76)"
    },
    "commits30": 8,
-   "commits90": 26,
+   "commits90": 24,
    "commits365": 142,
    "commitsAll": 142,
    "latestRelease": null,
@@ -4233,7 +4503,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://bettercallzaal.com/",
-    "checkedAt": "2026-12-26T10:01:35.009Z"
+    "checkedAt": "2026-12-26T16:27:05.699Z"
    }
   },
   {
@@ -4335,110 +4605,6 @@
    "contributors": 1
   },
   {
-   "name": "zabalgames",
-   "nameWithOwner": "ZAODEVZ/zabalgames",
-   "account": "ZAODEVZ",
-   "url": "https://github.com/ZAODEVZ/zabalgames",
-   "description": null,
-   "homepage": "https://zabalgames.vercel.app",
-   "brand": "ZABAL",
-   "archived": false,
-   "fork": false,
-   "template": false,
-   "empty": false,
-   "createdAt": "2026-05-23T22:08:09Z",
-   "pushedAt": "2026-12-25T18:23:16Z",
-   "updatedAt": "2026-11-12T14:49:45Z",
-   "ageDays": 0,
-   "staleness": "hot",
-   "sizeKB": 13473,
-   "stars": 2,
-   "forks": 0,
-   "watchers": 0,
-   "openIssues": 8,
-   "openPRs": 1,
-   "license": "MIT",
-   "language": "HTML",
-   "languageColor": "#e34c26",
-   "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "pct": 67
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "pct": 30
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "pct": 1
-    },
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "pct": 1
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "pct": 0
-    }
-   ],
-   "topics": [],
-   "defaultBranch": "main",
-   "lastCommit": {
-    "at": "2026-12-25T12:20:49Z",
-    "message": "chore(backup): nightly KV export"
-   },
-   "commits30": 35,
-   "commits90": 96,
-   "commits365": 1692,
-   "commitsAll": 1692,
-   "latestRelease": null,
-   "releaseCount": 0,
-   "hasReadme": true,
-   "readmeBytes": 16097,
-   "hasClaudeMd": true,
-   "hasLicenseFile": true,
-   "hasGitignore": true,
-   "hasEnvExample": false,
-   "workflows": [
-    "ci.yml",
-    "kv-backup.yml"
-   ],
-   "pkg": null,
-   "hygiene": {
-    "checks": {
-     "description": false,
-     "topics": false,
-     "readme": true,
-     "license": true,
-     "homepage": true,
-     "ci": true,
-     "gitignore": true
-    },
-    "passed": 5,
-    "total": 7,
-    "score": 71
-   },
-   "contributors": 4,
-   "lastRun": {
-    "name": "CI",
-    "status": "completed",
-    "conclusion": "success",
-    "at": "2026-12-25T18:23:49Z",
-    "url": "https://github.com/ZAODEVZ/zabalgames/actions/runs/51828664833"
-   },
-   "deploy": {
-    "status": 200,
-    "finalUrl": "https://zabalgamez.com/",
-    "checkedAt": "2026-12-26T10:01:36.985Z"
-   }
-  },
-  {
    "name": "zaowire",
    "nameWithOwner": "ZAODEVZ/zaowire",
    "account": "ZAODEVZ",
@@ -4453,7 +4619,7 @@
    "createdAt": "2026-11-12T14:09:45Z",
    "pushedAt": "2026-12-25T14:00:55Z",
    "updatedAt": "2026-11-12T15:11:30Z",
-   "ageDays": 0,
+   "ageDays": 1,
    "staleness": "hot",
    "sizeKB": 10080,
    "stars": 0,
@@ -4523,89 +4689,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaodevz.github.io/zaowire/",
-    "checkedAt": "2026-12-26T10:01:36.952Z"
-   }
-  },
-  {
-   "name": "zao-stats",
-   "nameWithOwner": "ZAODEVZ/zao-stats",
-   "account": "ZAODEVZ",
-   "url": "https://github.com/ZAODEVZ/zao-stats",
-   "description": "ZAO Respect holders on Optimism and WaveWarZ numbers, read from the source every night",
-   "homepage": null,
-   "brand": "ZAO Core",
-   "archived": false,
-   "fork": false,
-   "template": false,
-   "empty": false,
-   "createdAt": "2026-11-13T04:48:52Z",
-   "pushedAt": "2026-12-25T11:06:26Z",
-   "updatedAt": "2026-11-13T04:49:23Z",
-   "ageDays": 0,
-   "staleness": "hot",
-   "sizeKB": 565,
-   "stars": 0,
-   "forks": 0,
-   "watchers": 0,
-   "openIssues": 0,
-   "openPRs": 0,
-   "license": "NOASSERTION",
-   "language": "JavaScript",
-   "languageColor": "#f1e05a",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "pct": 100
-    }
-   ],
-   "topics": [],
-   "defaultBranch": "main",
-   "lastCommit": {
-    "at": "2026-12-25T11:06:25Z",
-    "message": "update: 2026-12-25"
-   },
-   "commits30": 29,
-   "commits90": 44,
-   "commits365": 44,
-   "commitsAll": 44,
-   "latestRelease": null,
-   "releaseCount": 0,
-   "hasReadme": true,
-   "readmeBytes": 6327,
-   "hasClaudeMd": false,
-   "hasLicenseFile": true,
-   "hasGitignore": true,
-   "hasEnvExample": false,
-   "workflows": [
-    "update.yml"
-   ],
-   "pkg": {
-    "deps": 0,
-    "devDeps": 0,
-    "framework": null
-   },
-   "hygiene": {
-    "checks": {
-     "description": true,
-     "topics": false,
-     "readme": true,
-     "license": true,
-     "homepage": false,
-     "ci": true,
-     "gitignore": true
-    },
-    "passed": 5,
-    "total": 7,
-    "score": 71
-   },
-   "contributors": 2,
-   "lastRun": {
-    "name": "pages build and deployment",
-    "status": "completed",
-    "conclusion": "success",
-    "at": "2026-12-25T11:07:16Z",
-    "url": "https://github.com/ZAODEVZ/zao-stats/actions/runs/51775183850"
+    "checkedAt": "2026-12-26T16:27:07.739Z"
    }
   },
   {
@@ -4663,7 +4747,7 @@
     "message": "Default thumbnail for episodes without their own image (#60)"
    },
    "commits30": 15,
-   "commits90": 28,
+   "commits90": 27,
    "commits365": 90,
    "commitsAll": 90,
    "latestRelease": null,
@@ -4701,7 +4785,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://bczyapz.com/",
-    "checkedAt": "2026-12-26T10:01:37.061Z"
+    "checkedAt": "2026-12-26T16:27:07.790Z"
    }
   },
   {
@@ -4764,7 +4848,7 @@
     "message": "Tom Fellenz: general performer page, off the 2027 bill (#526)"
    },
    "commits30": 16,
-   "commits90": 172,
+   "commits90": 158,
    "commits365": 855,
    "commitsAll": 855,
    "latestRelease": null,
@@ -4804,97 +4888,13 @@
     "name": "Uptime",
     "status": "completed",
     "conclusion": "success",
-    "at": "2026-12-26T07:06:44Z",
-    "url": "https://github.com/ZAODEVZ/ZAOstock/actions/runs/51913244815"
+    "at": "2026-12-26T14:06:44Z",
+    "url": "https://github.com/ZAODEVZ/ZAOstock/actions/runs/51958713313"
    },
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaostock.com/",
-    "checkedAt": "2026-12-26T10:01:37.009Z"
-   }
-  },
-  {
-   "name": "zorca",
-   "nameWithOwner": "bettercallzaal/zorca",
-   "account": "bettercallzaal",
-   "url": "https://github.com/bettercallzaal/zorca",
-   "description": "The ZAO orchestration layer for Orca",
-   "homepage": null,
-   "brand": "Dev Infra",
-   "archived": false,
-   "fork": false,
-   "template": false,
-   "empty": false,
-   "createdAt": "2026-08-26T01:21:25Z",
-   "pushedAt": "2026-12-25T07:24:13Z",
-   "updatedAt": "2026-11-09T17:16:28Z",
-   "ageDays": 1,
-   "staleness": "hot",
-   "sizeKB": 2197,
-   "stars": 0,
-   "forks": 1,
-   "watchers": 0,
-   "openIssues": 0,
-   "openPRs": 12,
-   "license": "MIT",
-   "language": "Python",
-   "languageColor": "#3572A5",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "pct": 99
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "pct": 1
-    }
-   ],
-   "topics": [],
-   "defaultBranch": "main",
-   "lastCommit": {
-    "at": "2026-12-25T01:47:42Z",
-    "message": "session-tell: a finished Claude Code session writes one line, and a r…"
-   },
-   "commits30": 69,
-   "commits90": 74,
-   "commits365": 167,
-   "commitsAll": 167,
-   "latestRelease": null,
-   "releaseCount": 0,
-   "hasReadme": true,
-   "readmeBytes": 9864,
-   "hasClaudeMd": true,
-   "hasLicenseFile": true,
-   "hasGitignore": true,
-   "hasEnvExample": false,
-   "workflows": [
-    "ci.yml",
-    "privacy-guard.yml"
-   ],
-   "pkg": null,
-   "hygiene": {
-    "checks": {
-     "description": true,
-     "topics": false,
-     "readme": true,
-     "license": true,
-     "homepage": false,
-     "ci": true,
-     "gitignore": true
-    },
-    "passed": 5,
-    "total": 7,
-    "score": 71
-   },
-   "contributors": 3,
-   "lastRun": {
-    "name": "Privacy guard",
-    "status": "completed",
-    "conclusion": "success",
-    "at": "2026-12-25T07:25:18Z",
-    "url": "https://github.com/bettercallzaal/zorca/actions/runs/51747092911"
+    "checkedAt": "2026-12-26T16:27:07.807Z"
    }
   },
   {
@@ -5261,7 +5261,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zuke.thezao.com/",
-    "checkedAt": "2026-12-26T10:01:37.203Z"
+    "checkedAt": "2026-12-26T16:27:08.123Z"
    }
   },
   {
@@ -5354,7 +5354,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://imanprojects.vercel.app/login?from=%2F",
-    "checkedAt": "2026-12-26T10:01:36.570Z"
+    "checkedAt": "2026-12-26T16:27:07.503Z"
    }
   },
   {
@@ -5417,7 +5417,7 @@
     "message": "drafts: Authentic Automation daily series, Day 1 to 7 and the repo as…"
    },
    "commits30": 15,
-   "commits90": 77,
+   "commits90": 70,
    "commits365": 156,
    "commitsAll": 156,
    "latestRelease": null,
@@ -5458,7 +5458,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaoonparagraph.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:34.882Z"
+    "checkedAt": "2026-12-26T16:27:05.639Z"
    }
   },
   {
@@ -5573,7 +5573,7 @@
    "deploy": {
     "status": 404,
     "finalUrl": "https://zabalartsubmission.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:34.790Z"
+    "checkedAt": "2026-12-26T16:27:05.506Z"
    }
   },
   {
@@ -5666,7 +5666,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://fishbowlz.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:34.907Z"
+    "checkedAt": "2026-12-26T16:27:05.852Z"
    }
   },
   {
@@ -5833,7 +5833,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zabalnewsletterbuilder.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.163Z"
+    "checkedAt": "2026-12-26T16:27:05.846Z"
    }
   },
   {
@@ -5921,7 +5921,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://ethboulderjournal.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.147Z"
+    "checkedAt": "2026-12-26T16:27:07.161Z"
    }
   },
   {
@@ -6009,7 +6009,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://101.thezao.com/",
-    "checkedAt": "2026-12-26T10:01:37.202Z"
+    "checkedAt": "2026-12-26T16:27:07.883Z"
    }
   },
   {
@@ -6088,7 +6088,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://bettercallzaal.github.io/cannon-zaal/",
-    "checkedAt": "2026-12-26T10:01:35.049Z"
+    "checkedAt": "2026-12-26T16:27:05.758Z"
    }
   },
   {
@@ -6181,7 +6181,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://b-zbuild-2.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.116Z"
+    "checkedAt": "2026-12-26T16:27:05.944Z"
    }
   },
   {
@@ -6269,7 +6269,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zlank.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.188Z"
+    "checkedAt": "2026-12-26T16:27:06.515Z"
    }
   },
   {
@@ -6518,13 +6518,13 @@
     "name": "Firestore daily backup",
     "status": "completed",
     "conclusion": "success",
-    "at": "2026-12-25T16:19:00Z",
-    "url": "https://github.com/bettercallzaal/CoCConcertZ/actions/runs/51813396878"
+    "at": "2026-12-26T15:33:48Z",
+    "url": "https://github.com/bettercallzaal/CoCConcertZ/actions/runs/51968843476"
    },
    "deploy": {
     "status": 200,
     "finalUrl": "https://co-c-concert-z.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.146Z"
+    "checkedAt": "2026-12-26T16:27:05.996Z"
    }
   },
   {
@@ -6664,7 +6664,7 @@
     "message": "Point the Nexus booking link at the live Cal.com page (ORD-2583) (#56)"
    },
    "commits30": 2,
-   "commits90": 3,
+   "commits90": 2,
    "commits365": 109,
    "commitsAll": 109,
    "latestRelease": {
@@ -6702,7 +6702,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://nexus.thezao.com/",
-    "checkedAt": "2026-12-26T10:01:35.679Z"
+    "checkedAt": "2026-12-26T16:27:06.245Z"
    }
   },
   {
@@ -6780,7 +6780,7 @@
     "message": "ZOE: one thing at a time, no code blocks, no merges from memory (ORD-…"
    },
    "commits30": 45,
-   "commits90": 634,
+   "commits90": 632,
    "commits365": 5957,
    "commitsAll": 5957,
    "latestRelease": null,
@@ -6829,13 +6829,13 @@
     "name": "merge-pause-sweep",
     "status": "completed",
     "conclusion": "success",
-    "at": "2026-12-26T07:49:58Z",
-    "url": "https://github.com/ZAODEVZ/ZAOOS/actions/runs/51917757668"
+    "at": "2026-12-26T14:31:08Z",
+    "url": "https://github.com/ZAODEVZ/ZAOOS/actions/runs/51961525015"
    },
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaoos.com/",
-    "checkedAt": "2026-12-26T10:01:37.275Z"
+    "checkedAt": "2026-12-26T16:27:08.069Z"
    }
   },
   {
@@ -6853,7 +6853,7 @@
    "createdAt": "2026-05-24T17:39:54Z",
    "pushedAt": "2026-12-24T14:10:26Z",
    "updatedAt": "2026-12-23T22:41:48Z",
-   "ageDays": 1,
+   "ageDays": 2,
    "staleness": "hot",
    "sizeKB": 2677,
    "stars": 2,
@@ -6944,7 +6944,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://fractal.thezao.com/",
-    "checkedAt": "2026-12-26T10:01:37.444Z"
+    "checkedAt": "2026-12-26T16:27:08.065Z"
    }
   },
   {
@@ -6962,7 +6962,7 @@
    "createdAt": "2026-07-17T19:11:54Z",
    "pushedAt": "2026-12-24T13:30:00Z",
    "updatedAt": "2026-11-24T23:39:45Z",
-   "ageDays": 1,
+   "ageDays": 2,
    "staleness": "hot",
    "sizeKB": 505,
    "stars": 0,
@@ -6997,7 +6997,7 @@
     "message": "Update next and eslint-config-next to 15.5.31 (#282)"
    },
    "commits30": 2,
-   "commits90": 8,
+   "commits90": 6,
    "commits365": 49,
    "commitsAll": 49,
    "latestRelease": null,
@@ -7041,7 +7041,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zoostr.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.389Z"
+    "checkedAt": "2026-12-26T16:27:06.267Z"
    }
   },
   {
@@ -7154,7 +7154,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zao-video-editor.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.228Z"
+    "checkedAt": "2026-12-26T16:27:06.166Z"
    }
   },
   {
@@ -7247,7 +7247,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://b-zbuild-2.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.153Z"
+    "checkedAt": "2026-12-26T16:27:07.940Z"
    }
   },
   {
@@ -7355,7 +7355,7 @@
    "deploy": {
     "status": 0,
     "error": "unreachable",
-    "checkedAt": "2026-12-26T10:01:35.078Z"
+    "checkedAt": "2026-12-26T16:27:05.944Z"
    }
   },
   {
@@ -7685,7 +7685,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://za-oartizen.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.209Z"
+    "checkedAt": "2026-12-26T16:27:08.243Z"
    }
   },
   {
@@ -7703,7 +7703,7 @@
    "createdAt": "2026-10-23T11:35:12Z",
    "pushedAt": "2026-12-23T15:22:46Z",
    "updatedAt": "2026-11-11T12:44:07Z",
-   "ageDays": 2,
+   "ageDays": 3,
    "staleness": "hot",
    "sizeKB": 10433,
    "stars": 0,
@@ -7782,7 +7782,7 @@
    "deploy": {
     "status": 404,
     "finalUrl": "https://zao-website.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.209Z"
+    "checkedAt": "2026-12-26T16:27:07.957Z"
    }
   },
   {
@@ -7992,7 +7992,7 @@
     "message": "docs: Paragraph settings review, read-only, with a step and a recomme…"
    },
    "commits30": 0,
-   "commits90": 44,
+   "commits90": 37,
    "commits365": 123,
    "commitsAll": 123,
    "latestRelease": null,
@@ -8026,7 +8026,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaoonparagraph.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.217Z"
+    "checkedAt": "2026-12-26T16:27:07.967Z"
    }
   },
   {
@@ -8044,8 +8044,8 @@
    "createdAt": "2026-07-08T11:32:11Z",
    "pushedAt": "2026-12-18T11:11:39Z",
    "updatedAt": "2026-10-24T17:14:44Z",
-   "ageDays": 7,
-   "staleness": "hot",
+   "ageDays": 8,
+   "staleness": "active",
    "sizeKB": 10148,
    "stars": 0,
    "forks": 0,
@@ -8118,8 +8118,8 @@
    "createdAt": "2026-05-28T09:45:18Z",
    "pushedAt": "2026-12-18T10:22:09Z",
    "updatedAt": "2026-10-08T12:45:57Z",
-   "ageDays": 7,
-   "staleness": "hot",
+   "ageDays": 8,
+   "staleness": "active",
    "sizeKB": 83,
    "stars": 0,
    "forks": 0,
@@ -8200,8 +8200,8 @@
    "createdAt": "2026-12-01T17:46:53Z",
    "pushedAt": "2026-12-18T10:22:06Z",
    "updatedAt": "2026-12-01T17:47:07Z",
-   "ageDays": 7,
-   "staleness": "hot",
+   "ageDays": 8,
+   "staleness": "active",
    "sizeKB": 9,
    "stars": 0,
    "forks": 0,
@@ -8274,7 +8274,7 @@
    "createdAt": "2026-11-04T11:49:07Z",
    "pushedAt": "2026-12-14T15:09:34Z",
    "updatedAt": "2026-12-18T10:18:12Z",
-   "ageDays": 11,
+   "ageDays": 12,
    "staleness": "active",
    "sizeKB": 9,
    "stars": 0,
@@ -8337,7 +8337,7 @@
    "createdAt": "2026-07-21T21:36:58Z",
    "pushedAt": "2026-12-14T15:09:27Z",
    "updatedAt": "2026-12-18T10:18:13Z",
-   "ageDays": 11,
+   "ageDays": 12,
    "staleness": "active",
    "sizeKB": 851,
    "stars": 0,
@@ -8412,7 +8412,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://the-zaodev-zapp-new.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.270Z"
+    "checkedAt": "2026-12-26T16:27:08.167Z"
    }
   },
   {
@@ -8515,7 +8515,7 @@
    "createdAt": "2026-11-30T22:22:30Z",
    "pushedAt": "2026-12-08T11:37:02Z",
    "updatedAt": "2026-11-30T22:22:32Z",
-   "ageDays": 17,
+   "ageDays": 18,
    "staleness": "active",
    "sizeKB": 43,
    "stars": 0,
@@ -8657,7 +8657,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaaltimelinev1.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.277Z"
+    "checkedAt": "2026-12-26T16:27:06.367Z"
    }
   },
   {
@@ -8769,7 +8769,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://co-c-concert-z.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.289Z"
+    "checkedAt": "2026-12-26T16:27:08.036Z"
    }
   },
   {
@@ -8787,7 +8787,7 @@
    "createdAt": "2026-08-17T13:24:51Z",
    "pushedAt": "2026-12-04T14:29:25Z",
    "updatedAt": "2026-10-02T07:05:49Z",
-   "ageDays": 21,
+   "ageDays": 22,
    "staleness": "active",
    "sizeKB": 51934,
    "stars": 0,
@@ -8877,7 +8877,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://munderdiffl.in/",
-    "checkedAt": "2026-12-26T10:01:35.324Z"
+    "checkedAt": "2026-12-26T16:27:06.142Z"
    }
   },
   {
@@ -8895,7 +8895,7 @@
    "createdAt": "2026-07-04T13:13:11Z",
    "pushedAt": "2026-12-04T13:38:06Z",
    "updatedAt": "2026-10-16T10:21:36Z",
-   "ageDays": 21,
+   "ageDays": 22,
    "staleness": "active",
    "sizeKB": 712,
    "stars": 0,
@@ -8964,13 +8964,13 @@
     "name": "fire scheduled casts",
     "status": "completed",
     "conclusion": "success",
-    "at": "2026-12-26T09:28:37Z",
-    "url": "https://github.com/bettercallzaal/zaal-client/actions/runs/51928242562"
+    "at": "2026-12-26T15:48:37Z",
+    "url": "https://github.com/bettercallzaal/zaal-client/actions/runs/51970575688"
    },
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaalcaster.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.354Z"
+    "checkedAt": "2026-12-26T16:27:06.279Z"
    }
   },
   {
@@ -9067,7 +9067,7 @@
    "createdAt": "2026-12-03T11:26:40Z",
    "pushedAt": "2026-12-03T11:26:46Z",
    "updatedAt": "2026-12-03T11:26:50Z",
-   "ageDays": 22,
+   "ageDays": 23,
    "staleness": "active",
    "sizeKB": 18,
    "stars": 0,
@@ -9140,7 +9140,7 @@
    "createdAt": "2026-11-30T12:31:13Z",
    "pushedAt": "2026-11-30T12:31:22Z",
    "updatedAt": "2026-11-30T13:54:44Z",
-   "ageDays": 25,
+   "ageDays": 26,
    "staleness": "active",
    "sizeKB": 6,
    "stars": 0,
@@ -9214,7 +9214,7 @@
    "createdAt": "2026-05-30T00:47:47Z",
    "pushedAt": "2026-11-30T11:33:33Z",
    "updatedAt": "2026-09-21T03:48:18Z",
-   "ageDays": 25,
+   "ageDays": 26,
    "staleness": "active",
    "sizeKB": 286,
    "stars": 0,
@@ -9362,7 +9362,7 @@
    "deploy": {
     "status": 404,
     "finalUrl": "https://zaaltimelinev1-1.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.304Z"
+    "checkedAt": "2026-12-26T16:27:06.183Z"
    }
   },
   {
@@ -9523,7 +9523,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://resumev-1.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.329Z"
+    "checkedAt": "2026-12-26T16:27:06.357Z"
    }
   },
   {
@@ -9597,7 +9597,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://stream.wavewarz.info/stream/",
-    "checkedAt": "2026-12-26T10:01:35.945Z"
+    "checkedAt": "2026-12-26T16:27:06.685Z"
    }
   },
   {
@@ -9689,7 +9689,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zabalnewsletter.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.664Z"
+    "checkedAt": "2026-12-26T16:27:06.403Z"
    }
   },
   {
@@ -9829,7 +9829,7 @@
    "createdAt": "2026-11-24T10:41:11Z",
    "pushedAt": "2026-11-24T10:47:34Z",
    "updatedAt": "2026-11-24T10:41:11Z",
-   "ageDays": 31,
+   "ageDays": 32,
    "staleness": "warm",
    "sizeKB": 439,
    "stars": 0,
@@ -9864,7 +9864,7 @@
     "message": "One page: live Boostr stats on the new domain, null-safe rows, redire…"
    },
    "commits30": 0,
-   "commits90": 3,
+   "commits90": 1,
    "commits365": 44,
    "commitsAll": 44,
    "latestRelease": null,
@@ -9902,7 +9902,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zoostr.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.360Z"
+    "checkedAt": "2026-12-26T16:27:08.175Z"
    }
   },
   {
@@ -9920,7 +9920,7 @@
    "createdAt": "2026-11-19T13:03:20Z",
    "pushedAt": "2026-11-23T11:20:29Z",
    "updatedAt": "2026-11-19T13:24:03Z",
-   "ageDays": 32,
+   "ageDays": 33,
    "staleness": "warm",
    "sizeKB": 945,
    "stars": 0,
@@ -9980,7 +9980,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zoostr-snap.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.821Z"
+    "checkedAt": "2026-12-26T16:27:08.569Z"
    }
   },
   {
@@ -10100,7 +10100,7 @@
    "createdAt": "2025-12-18T00:18:12Z",
    "pushedAt": "2026-11-19T16:06:35Z",
    "updatedAt": "2026-08-25T23:17:39Z",
-   "ageDays": 36,
+   "ageDays": 37,
    "staleness": "warm",
    "sizeKB": 188,
    "stars": 0,
@@ -10170,7 +10170,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaoprojects.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.028Z"
+    "checkedAt": "2026-12-26T16:27:06.978Z"
    }
   },
   {
@@ -10244,7 +10244,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://thezao-com-iman-ui.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.430Z"
+    "checkedAt": "2026-12-26T16:27:08.271Z"
    }
   },
   {
@@ -10312,7 +10312,7 @@
    "deploy": {
     "status": 404,
     "finalUrl": "https://www.songchainn.xyz/wavewarz-africa",
-    "checkedAt": "2026-12-26T10:01:37.616Z"
+    "checkedAt": "2026-12-26T16:27:08.328Z"
    }
   },
   {
@@ -10330,7 +10330,7 @@
    "createdAt": "2026-11-01T13:09:50Z",
    "pushedAt": "2026-11-13T11:57:21Z",
    "updatedAt": "2026-11-11T04:35:07Z",
-   "ageDays": 42,
+   "ageDays": 43,
    "staleness": "warm",
    "sizeKB": 25,
    "stars": 0,
@@ -10469,7 +10469,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://bettercallzaal.github.io/zaal-eth/",
-    "checkedAt": "2026-12-26T10:01:35.607Z"
+    "checkedAt": "2026-12-26T16:27:06.395Z"
    }
   },
   {
@@ -10487,7 +10487,7 @@
    "createdAt": "2026-10-12T19:36:56Z",
    "pushedAt": "2026-11-10T15:59:48Z",
    "updatedAt": "2026-10-12T19:36:57Z",
-   "ageDays": 45,
+   "ageDays": 46,
    "staleness": "warm",
    "sizeKB": 172769,
    "stars": 0,
@@ -10563,7 +10563,7 @@
    "deploy": {
     "status": 404,
     "finalUrl": "https://aurdour.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.466Z"
+    "checkedAt": "2026-12-26T16:27:08.149Z"
    }
   },
   {
@@ -10644,7 +10644,7 @@
    "createdAt": "2026-11-01T13:58:24Z",
    "pushedAt": "2026-11-01T13:58:58Z",
    "updatedAt": "2026-11-01T13:59:02Z",
-   "ageDays": 54,
+   "ageDays": 55,
    "staleness": "warm",
    "sizeKB": 42,
    "stars": 0,
@@ -10722,7 +10722,7 @@
    "createdAt": "2026-11-01T01:26:22Z",
    "pushedAt": "2026-10-31T12:05:51Z",
    "updatedAt": "2026-11-01T01:26:22Z",
-   "ageDays": 55,
+   "ageDays": 56,
    "staleness": "warm",
    "sizeKB": 775,
    "stars": 0,
@@ -10879,7 +10879,7 @@
    "createdAt": "2026-10-22T11:57:42Z",
    "pushedAt": "2026-10-29T10:05:21Z",
    "updatedAt": "2026-10-22T11:57:43Z",
-   "ageDays": 57,
+   "ageDays": 58,
    "staleness": "warm",
    "sizeKB": 708671,
    "stars": 0,
@@ -11045,7 +11045,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://orca.dev/",
-    "checkedAt": "2026-12-26T10:01:35.733Z"
+    "checkedAt": "2026-12-26T16:27:06.418Z"
    }
   },
   {
@@ -11132,7 +11132,7 @@
    "createdAt": "2026-10-18T13:14:57Z",
    "pushedAt": "2026-10-18T14:41:11Z",
    "updatedAt": "2026-10-23T13:29:57Z",
-   "ageDays": 68,
+   "ageDays": 69,
    "staleness": "warm",
    "sizeKB": 131,
    "stars": 1,
@@ -11224,7 +11224,7 @@
    "createdAt": "2026-06-14T21:50:36Z",
    "pushedAt": "2026-10-18T13:38:29Z",
    "updatedAt": "2026-11-28T01:57:08Z",
-   "ageDays": 68,
+   "ageDays": 69,
    "staleness": "warm",
    "sizeKB": 12319,
    "stars": 2,
@@ -11334,7 +11334,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zingfisher-webapp.vercel.app/learn",
-    "checkedAt": "2026-12-26T10:01:35.768Z"
+    "checkedAt": "2026-12-26T16:27:06.803Z"
    }
   },
   {
@@ -11352,7 +11352,7 @@
    "createdAt": "2026-10-15T13:48:51Z",
    "pushedAt": "2026-10-15T13:54:20Z",
    "updatedAt": "2026-10-15T13:48:52Z",
-   "ageDays": 71,
+   "ageDays": 72,
    "staleness": "warm",
    "sizeKB": 6714,
    "stars": 0,
@@ -11382,7 +11382,7 @@
     "message": "Earned media: People in Crypto feature on the Media section (#57)"
    },
    "commits30": 0,
-   "commits90": 9,
+   "commits90": 7,
    "commits365": 125,
    "commitsAll": 125,
    "latestRelease": null,
@@ -11413,7 +11413,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://bettercallzaal.com/",
-    "checkedAt": "2026-12-26T10:01:37.650Z"
+    "checkedAt": "2026-12-26T16:27:08.318Z"
    }
   },
   {
@@ -11431,7 +11431,7 @@
    "createdAt": "2026-10-15T13:18:29Z",
    "pushedAt": "2026-10-15T13:31:03Z",
    "updatedAt": "2026-10-15T13:18:29Z",
-   "ageDays": 71,
+   "ageDays": 72,
    "staleness": "warm",
    "sizeKB": 45,
    "stars": 0,
@@ -11570,7 +11570,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://poidhz.com/",
-    "checkedAt": "2026-12-26T10:01:37.737Z"
+    "checkedAt": "2026-12-26T16:27:08.573Z"
    }
   },
   {
@@ -11667,7 +11667,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://sideby-sidev2.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.955Z"
+    "checkedAt": "2026-12-26T16:27:06.906Z"
    }
   },
   {
@@ -11866,7 +11866,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://bettercallzaal-coding-hub.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.924Z"
+    "checkedAt": "2026-12-26T16:27:06.738Z"
    }
   },
   {
@@ -11884,7 +11884,7 @@
    "createdAt": "2026-02-26T20:24:08Z",
    "pushedAt": "2026-10-08T12:45:05Z",
    "updatedAt": "2026-10-08T12:45:10Z",
-   "ageDays": 78,
+   "ageDays": 79,
    "staleness": "warm",
    "sizeKB": 362,
    "stars": 0,
@@ -12132,7 +12132,7 @@
    "createdAt": "2026-08-01T21:08:52Z",
    "pushedAt": "2026-09-18T13:32:33Z",
    "updatedAt": "2026-09-18T13:32:37Z",
-   "ageDays": 98,
+   "ageDays": 99,
    "staleness": "cooling",
    "sizeKB": 15,
    "stars": 0,
@@ -12188,7 +12188,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://gnome-pear-club.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.769Z"
+    "checkedAt": "2026-12-26T16:27:06.602Z"
    }
   },
   {
@@ -12399,7 +12399,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://ecc.tools/",
-    "checkedAt": "2026-12-26T10:01:35.993Z"
+    "checkedAt": "2026-12-26T16:27:06.658Z"
    }
   },
   {
@@ -13046,7 +13046,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zabalsocials.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.856Z"
+    "checkedAt": "2026-12-26T16:27:06.772Z"
    }
   },
   {
@@ -13124,7 +13124,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zabalsnap1.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.143Z"
+    "checkedAt": "2026-12-26T16:27:07.047Z"
    }
   },
   {
@@ -13333,7 +13333,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://wavewarzapp.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.941Z"
+    "checkedAt": "2026-12-26T16:27:06.876Z"
    }
   },
   {
@@ -13505,7 +13505,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://textsplitter-olive.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:35.978Z"
+    "checkedAt": "2026-12-26T16:27:06.878Z"
    }
   },
   {
@@ -13719,7 +13719,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://nouns-snap.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.172Z"
+    "checkedAt": "2026-12-26T16:27:07.177Z"
    }
   },
   {
@@ -13860,7 +13860,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://ltaesnap.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.333Z"
+    "checkedAt": "2026-12-26T16:27:08.283Z"
    }
   },
   {
@@ -13938,7 +13938,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://duodo-snap.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.175Z"
+    "checkedAt": "2026-12-26T16:27:07.138Z"
    }
   },
   {
@@ -14026,7 +14026,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://bettercallzaal-strategies.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.230Z"
+    "checkedAt": "2026-12-26T16:27:07.292Z"
    }
   },
   {
@@ -14281,7 +14281,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zao-leaderboard.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.211Z"
+    "checkedAt": "2026-12-26T16:27:07.019Z"
    }
   },
   {
@@ -14693,7 +14693,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://the-zao-zone.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.693Z"
+    "checkedAt": "2026-12-26T16:27:08.605Z"
    }
   },
   {
@@ -14711,7 +14711,7 @@
    "createdAt": "2026-07-07T16:02:40Z",
    "pushedAt": "2026-07-10T12:07:34Z",
    "updatedAt": "2026-12-05T19:40:51Z",
-   "ageDays": 168,
+   "ageDays": 169,
    "staleness": "cooling",
    "sizeKB": 443,
    "stars": 0,
@@ -15057,7 +15057,7 @@
    "createdAt": "2026-07-04T13:56:21Z",
    "pushedAt": "2026-07-04T13:56:23Z",
    "updatedAt": "2026-07-04T13:56:27Z",
-   "ageDays": 174,
+   "ageDays": 175,
    "staleness": "cooling",
    "sizeKB": 4,
    "stars": 0,
@@ -15203,7 +15203,7 @@
    "createdAt": "2026-07-03T11:56:37Z",
    "pushedAt": "2026-07-03T13:39:25Z",
    "updatedAt": "2026-12-05T19:40:50Z",
-   "ageDays": 175,
+   "ageDays": 176,
    "staleness": "cooling",
    "sizeKB": 137,
    "stars": 0,
@@ -15278,7 +15278,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaonexus-iman-ui.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.637Z"
+    "checkedAt": "2026-12-26T16:27:08.494Z"
    }
   },
   {
@@ -15296,7 +15296,7 @@
    "createdAt": "2026-07-02T14:52:48Z",
    "pushedAt": "2026-07-02T15:13:24Z",
    "updatedAt": "2026-07-02T15:15:52Z",
-   "ageDays": 176,
+   "ageDays": 177,
    "staleness": "cooling",
    "sizeKB": 11,
    "stars": 0,
@@ -15352,7 +15352,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://compliance-zm.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.648Z"
+    "checkedAt": "2026-12-26T16:27:08.409Z"
    }
   },
   {
@@ -15370,7 +15370,7 @@
    "createdAt": "2026-07-02T12:40:43Z",
    "pushedAt": "2026-07-02T14:37:41Z",
    "updatedAt": "2026-12-08T23:01:43Z",
-   "ageDays": 176,
+   "ageDays": 177,
    "staleness": "cooling",
    "sizeKB": 1226,
    "stars": 0,
@@ -15426,7 +15426,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://wavewarzafrica-invites.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:37.669Z"
+    "checkedAt": "2026-12-26T16:27:08.442Z"
    }
   },
   {
@@ -15517,7 +15517,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://101.thezao.com/",
-    "checkedAt": "2026-12-26T10:01:36.303Z"
+    "checkedAt": "2026-12-26T16:27:07.385Z"
    }
   },
   {
@@ -15610,7 +15610,7 @@
    "deploy": {
     "status": 404,
     "finalUrl": "https://zao-stock.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.181Z"
+    "checkedAt": "2026-12-26T16:27:07.063Z"
    }
   },
   {
@@ -15698,7 +15698,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zaostock.com/",
-    "checkedAt": "2026-12-26T10:01:36.390Z"
+    "checkedAt": "2026-12-26T16:27:07.249Z"
    }
   },
   {
@@ -15782,7 +15782,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://riverside-group-demo.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.308Z"
+    "checkedAt": "2026-12-26T16:27:07.149Z"
    }
   },
   {
@@ -15800,7 +15800,7 @@
    "createdAt": "2026-03-08T21:46:14Z",
    "pushedAt": "2026-05-03T12:44:39Z",
    "updatedAt": "2026-05-03T12:44:42Z",
-   "ageDays": 236,
+   "ageDays": 237,
    "staleness": "cooling",
    "sizeKB": 4748,
    "stars": 0,
@@ -15870,7 +15870,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://farmdrop.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.353Z"
+    "checkedAt": "2026-12-26T16:27:07.160Z"
    }
   },
   {
@@ -15888,7 +15888,7 @@
    "createdAt": "2026-05-01T01:17:21Z",
    "pushedAt": "2026-05-01T10:33:02Z",
    "updatedAt": "2026-05-01T10:33:06Z",
-   "ageDays": 238,
+   "ageDays": 239,
    "staleness": "cooling",
    "sizeKB": 14898,
    "stars": 0,
@@ -15958,7 +15958,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://birthday.zaostock.com/",
-    "checkedAt": "2026-12-26T10:01:36.626Z"
+    "checkedAt": "2026-12-26T16:27:07.593Z"
    }
   },
   {
@@ -16051,7 +16051,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://recoup-api.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.389Z"
+    "checkedAt": "2026-12-26T16:27:07.355Z"
    }
   },
   {
@@ -16142,7 +16142,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://app.recoupable.dev/",
-    "checkedAt": "2026-12-26T10:01:36.915Z"
+    "checkedAt": "2026-12-26T16:27:07.658Z"
    }
   },
   {
@@ -16237,7 +16237,7 @@
    "createdAt": "2026-04-10T13:53:43Z",
    "pushedAt": "2026-04-13T14:48:24Z",
    "updatedAt": "2026-04-13T14:48:29Z",
-   "ageDays": 256,
+   "ageDays": 257,
    "staleness": "cooling",
    "sizeKB": 20812,
    "stars": 0,
@@ -16293,7 +16293,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://crownvics.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.419Z"
+    "checkedAt": "2026-12-26T16:27:07.283Z"
    }
   },
   {
@@ -16403,7 +16403,7 @@
    "createdAt": "2026-03-24T13:31:36Z",
    "pushedAt": "2026-03-25T15:47:13Z",
    "updatedAt": "2026-03-24T13:31:36Z",
-   "ageDays": 275,
+   "ageDays": 276,
    "staleness": "cooling",
    "sizeKB": 165472,
    "stars": 0,
@@ -16478,7 +16478,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://songjam-site-delta.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.614Z"
+    "checkedAt": "2026-12-26T16:27:07.551Z"
    }
   },
   {
@@ -16585,7 +16585,7 @@
    "createdAt": "2026-02-13T19:59:37Z",
    "pushedAt": "2026-03-03T14:01:07Z",
    "updatedAt": "2026-07-22T02:19:25Z",
-   "ageDays": 297,
+   "ageDays": 298,
    "staleness": "cooling",
    "sizeKB": 349,
    "stars": 0,
@@ -16742,7 +16742,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://zski.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.608Z"
+    "checkedAt": "2026-12-26T16:27:07.639Z"
    }
   },
   {
@@ -16899,7 +16899,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://cedartide.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.625Z"
+    "checkedAt": "2026-12-26T16:27:07.857Z"
    }
   },
   {
@@ -16988,7 +16988,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://fractalbotnov2025.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.630Z"
+    "checkedAt": "2026-12-26T16:27:07.443Z"
    }
   },
   {
@@ -17075,7 +17075,7 @@
    "createdAt": "2025-10-01T14:16:03Z",
    "pushedAt": "2025-10-01T14:18:53Z",
    "updatedAt": "2026-07-22T02:20:27Z",
-   "ageDays": 450,
+   "ageDays": 451,
    "staleness": "dormant",
    "sizeKB": 299,
    "stars": 0,
@@ -17144,7 +17144,7 @@
    "createdAt": "2025-09-09T07:28:54Z",
    "pushedAt": "2025-09-10T14:33:51Z",
    "updatedAt": "2026-07-22T02:20:25Z",
-   "ageDays": 471,
+   "ageDays": 472,
    "staleness": "dormant",
    "sizeKB": 751,
    "stars": 0,
@@ -17227,7 +17227,7 @@
    "createdAt": "2025-08-22T13:25:39Z",
    "pushedAt": "2025-08-26T14:34:52Z",
    "updatedAt": "2025-08-26T14:34:55Z",
-   "ageDays": 486,
+   "ageDays": 487,
    "staleness": "dormant",
    "sizeKB": 3,
    "stars": 0,
@@ -17375,7 +17375,7 @@
    "deploy": {
     "status": 404,
     "finalUrl": "https://zaiv-2.vercel.app/",
-    "checkedAt": "2026-12-26T10:01:36.613Z"
+    "checkedAt": "2026-12-26T16:27:07.442Z"
    }
   },
   {
@@ -17760,7 +17760,7 @@
    "createdAt": "2025-03-12T10:29:59Z",
    "pushedAt": "2025-03-12T15:35:44Z",
    "updatedAt": "2026-07-22T02:20:26Z",
-   "ageDays": 653,
+   "ageDays": 654,
    "staleness": "dormant",
    "sizeKB": 155510,
    "stars": 0,
@@ -17999,7 +17999,7 @@
    "deploy": {
     "status": 200,
     "finalUrl": "https://eliza.app/eliza/",
-    "checkedAt": "2026-12-26T10:01:37.064Z"
+    "checkedAt": "2026-12-26T16:27:08.158Z"
    }
   },
   {
